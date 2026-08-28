@@ -1,4 +1,4 @@
-# 国内怎么开通 X Premium？套餐选择、蓝标审核与常见问题
+## 国内怎么开通 X Premium？套餐选择、蓝标审核与常见问题
 
 X Premium 是 X（原 Twitter）推出的付费订阅服务，目前主要分为 **Basic、Premium 和 Premium+** 三个等级。
 
